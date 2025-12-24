@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas Saminnn ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(180deg, #b30000, #006400);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-weight: 300;
+    }
+    .tree {
+      font-size: 6rem;
+      margin: 20px 0;
+    }
+    .gifts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .gift {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    .gift:hover {
+      transform: scale(1.05);
+    }
+    .gift span {
+      font-size: 3rem;
+    }
+    footer {
+      padding: 30px 20px;
+      background: rgba(0,0,0,0.3);
+    }
+    iframe {
+      border-radius: 12px;
+      margin-top: 20px;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎄 Merry Christmas Saminnn 🎄</h1>
+    <h2>You are the most special gift in my life ❤️</h2>
+    <div class="tree">🎄✨🎁</div>
+  </header>  <section class="gifts">
+    <div class="gift">
+      <span>🎁</span>
+      <h3>Love</h3>
+      <p>Unlimited love, hugs, and kisses just for you.</p>
+    </div>
+    <div class="gift">
+      <span>💍</span>
+      <h3>Promise</h3>
+      <p>To stand by you, always and forever.</p>
+    </div>
+    <div class="gift">
+      <span>🌹</span>
+      <h3>Romance</h3>
+      <p>Every day with you feels magical.</p>
+    </div>
+    <div class="gift">
+      <span>⭐</span>
+      <h3>Memories</h3>
+      <p>Many beautiful moments waiting for us.</p>
+    </div>
+  </section>  <footer>
+    <h2>🎶 Last Christmas 🎶</h2>
+    <p>This song reminds me of you 💖</p>
+    <iframe width="360" height="215"
+      src="https://www.youtube.com/embed/E8gmARGvPlI?autoplay=0"
+      title="Last Christmas - Wham!"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+    <p style="margin-top:20px;">Made with ❤️ just for Saminnn</p>
+  </footer>
+</body>
+</html>
